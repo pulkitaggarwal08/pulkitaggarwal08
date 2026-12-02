@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 144" width="1200" height="144" role="img" aria-label="How I work: Discover, Scope, Build, Measure">
+<title>How I work: Discover, Scope, Build, Measure</title>
+<g transform="translate(8,8)">
+<rect width="264" height="128" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#e3b341">01</text>
+<text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">Discover</text>
+<text x="20" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">Interview users, map the</text>
+<text x="20" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">journey, find where it breaks</text>
+</g><path d="M280 72 h32" stroke="#30363d" stroke-width="2"/><path d="M306 66 l6 6 l-6 6" fill="none" stroke="#30363d" stroke-width="2"/><g transform="translate(320,8)">
+<rect width="264" height="128" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#e3b341">02</text>
+<text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">Scope</text>
+<text x="20" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">Rank problems by evidence,</text>
+<text x="20" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">cut to the smallest MVP</text>
+</g><path d="M592 72 h32" stroke="#30363d" stroke-width="2"/><path d="M618 66 l6 6 l-6 6" fill="none" stroke="#30363d" stroke-width="2"/><g transform="translate(632,8)">
+<rect width="264" height="128" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#e3b341">03</text>
+<text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">Build</text>
+<text x="20" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">Prototype it myself: agents,</text>
+<text x="20" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">RAG flows, web apps</text>
+</g><path d="M904 72 h32" stroke="#30363d" stroke-width="2"/><path d="M930 66 l6 6 l-6 6" fill="none" stroke="#30363d" stroke-width="2"/><g transform="translate(944,8)">
+<rect width="264" height="128" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#e3b341">04</text>
+<text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">Measure</text>
+<text x="20" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">Launch criteria and evals</text>
+<text x="20" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">set before rollout</text>
+</g>
+
+<rect x="8" y="8" width="264" height="128" rx="12" fill="none" stroke="#e3b341" stroke-width="2" opacity="0">
+<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.2;0.25;1" dur="8s" begin="0s" repeatCount="indefinite"/></rect><rect x="320" y="8" width="264" height="128" rx="12" fill="none" stroke="#e3b341" stroke-width="2" opacity="0">
+<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.2;0.25;1" dur="8s" begin="2s" repeatCount="indefinite"/></rect><rect x="632" y="8" width="264" height="128" rx="12" fill="none" stroke="#e3b341" stroke-width="2" opacity="0">
+<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.2;0.25;1" dur="8s" begin="4s" repeatCount="indefinite"/></rect><rect x="944" y="8" width="264" height="128" rx="12" fill="none" stroke="#e3b341" stroke-width="2" opacity="0">
+<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.2;0.25;1" dur="8s" begin="6s" repeatCount="indefinite"/></rect>
+</svg>
