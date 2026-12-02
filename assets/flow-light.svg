@@ -1,34 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 144" width="1200" height="144" role="img" aria-label="How I work: Discover, Scope, Build, Measure">
-<title>How I work: Discover, Scope, Build, Measure</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="How I work, with an example of each step: Discover, Scope, Build, Measure">
+<title>How I work, with an example of each step: Discover, Scope, Build, Measure</title>
 <g transform="translate(8,8)">
-<rect width="264" height="128" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect width="264" height="184" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#9a6700">01</text>
-<text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328">Discover</text>
-<text x="20" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">Interview users, map the</text>
-<text x="20" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">journey, find where it breaks</text>
-</g><path d="M280 72 h32" stroke="#d0d7de" stroke-width="2"/><path d="M306 66 l6 6 l-6 6" fill="none" stroke="#d0d7de" stroke-width="2"/><g transform="translate(320,8)">
-<rect width="264" height="128" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328">Discover</text>
+<text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">Interviewed 10 consultants to</text><text x="20" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">find why new-joiner access</text><text x="20" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">took weeks to set up</text>
+<line x1="20" y1="144" x2="244" y2="144" stroke="#d0d7de"/>
+<text x="20" y="167" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#59636e">↳ SCHNEIDER ELECTRIC</text>
+</g><path d="M280 100.0 h32" stroke="#d0d7de" stroke-width="2"/><path d="M306 94.0 l6 6 l-6 6" fill="none" stroke="#d0d7de" stroke-width="2"/><rect x="8" y="8" width="264" height="184" rx="12" fill="none" stroke="#9a6700" stroke-width="2" opacity="0">
+<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.2;0.25;1" dur="8s" begin="0s" repeatCount="indefinite"/></rect><g transform="translate(320,8)">
+<rect width="264" height="184" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#9a6700">02</text>
-<text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328">Scope</text>
-<text x="20" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">Rank problems by evidence,</text>
-<text x="20" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">cut to the smallest MVP</text>
-</g><path d="M592 72 h32" stroke="#d0d7de" stroke-width="2"/><path d="M618 66 l6 6 l-6 6" fill="none" stroke="#d0d7de" stroke-width="2"/><g transform="translate(632,8)">
-<rect width="264" height="128" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328">Scope</text>
+<text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">Ranked 8 ticketing complaint</text><text x="20" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">types by evidence, then cut</text><text x="20" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">v1 down to the top 3</text>
+<line x1="20" y1="144" x2="244" y2="144" stroke="#d0d7de"/>
+<text x="20" y="167" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#59636e">↳ PRESEAT</text>
+</g><path d="M592 100.0 h32" stroke="#d0d7de" stroke-width="2"/><path d="M618 94.0 l6 6 l-6 6" fill="none" stroke="#d0d7de" stroke-width="2"/><rect x="320" y="8" width="264" height="184" rx="12" fill="none" stroke="#9a6700" stroke-width="2" opacity="0">
+<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.2;0.25;1" dur="8s" begin="2s" repeatCount="indefinite"/></rect><g transform="translate(632,8)">
+<rect width="264" height="184" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#9a6700">03</text>
-<text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328">Build</text>
-<text x="20" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">Prototype it myself: agents,</text>
-<text x="20" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">RAG flows, web apps</text>
-</g><path d="M904 72 h32" stroke="#d0d7de" stroke-width="2"/><path d="M930 66 l6 6 l-6 6" fill="none" stroke="#d0d7de" stroke-width="2"/><g transform="translate(944,8)">
-<rect width="264" height="128" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328">Build</text>
+<text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">Shipped a prompt tool as a</text><text x="20" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">web app, then rebuilt it as</text><text x="20" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">a Copilot agent on feedback</text>
+<line x1="20" y1="144" x2="244" y2="144" stroke="#d0d7de"/>
+<text x="20" y="167" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#59636e">↳ PROMPT STUDIO</text>
+</g><path d="M904 100.0 h32" stroke="#d0d7de" stroke-width="2"/><path d="M930 94.0 l6 6 l-6 6" fill="none" stroke="#d0d7de" stroke-width="2"/><rect x="632" y="8" width="264" height="184" rx="12" fill="none" stroke="#9a6700" stroke-width="2" opacity="0">
+<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.2;0.25;1" dur="8s" begin="4s" repeatCount="indefinite"/></rect><g transform="translate(944,8)">
+<rect width="264" height="184" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#9a6700">04</text>
-<text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328">Measure</text>
-<text x="20" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">Launch criteria and evals</text>
-<text x="20" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">set before rollout</text>
-</g>
-
-<rect x="8" y="8" width="264" height="128" rx="12" fill="none" stroke="#9a6700" stroke-width="2" opacity="0">
-<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.2;0.25;1" dur="8s" begin="0s" repeatCount="indefinite"/></rect><rect x="320" y="8" width="264" height="128" rx="12" fill="none" stroke="#9a6700" stroke-width="2" opacity="0">
-<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.2;0.25;1" dur="8s" begin="2s" repeatCount="indefinite"/></rect><rect x="632" y="8" width="264" height="128" rx="12" fill="none" stroke="#9a6700" stroke-width="2" opacity="0">
-<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.2;0.25;1" dur="8s" begin="4s" repeatCount="indefinite"/></rect><rect x="944" y="8" width="264" height="128" rx="12" fill="none" stroke="#9a6700" stroke-width="2" opacity="0">
+<text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328">Measure</text>
+<text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">Set a 30-question eval for</text><text x="20" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">accuracy, hallucination and</text><text x="20" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">escalation before rollout</text>
+<line x1="20" y1="144" x2="244" y2="144" stroke="#d0d7de"/>
+<text x="20" y="167" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#59636e">↳ SCHNEIDER ELECTRIC</text>
+</g><rect x="944" y="8" width="264" height="184" rx="12" fill="none" stroke="#9a6700" stroke-width="2" opacity="0">
 <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.2;0.25;1" dur="8s" begin="6s" repeatCount="indefinite"/></rect>
 </svg>

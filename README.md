@@ -22,17 +22,33 @@ pulkit:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
-  <img alt="How I work: 1 Discover, interview users and map the journey. 2 Scope, rank problems by evidence and cut to the smallest MVP. 3 Build, prototype it myself. 4 Measure, set launch criteria and evals before rollout." src="assets/flow-light.svg" width="100%">
+  <img alt="How I work, with an example of each step. Discover: interviewed 10 consultants to find why new-joiner access took weeks (Schneider Electric). Scope: ranked 8 ticketing complaint types by evidence and cut v1 to the top 3 (Preseat). Build: shipped a prompt tool as a web app, then rebuilt it as a Copilot agent after feedback (Prompt Studio). Measure: set a 30-question eval for accuracy, hallucination and escalation before rollout (Schneider Electric)." src="assets/flow-light.svg" width="100%">
 </picture>
 
 ## Featured
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🔬 Ceteris
+<sub>IN PROGRESS · PRIVATE REPO</sub>
+
+**Did the launch actually work?** A causal-review agent for launches that weren't run as clean A/B tests: targeted, opt-in or phased rollouts. The LLM gathers context from flags, tickets and launch notes; every number is computed in code, never by the model.
+
+**Call I made:** when the data can't support an honest answer, it refuses, and recommends the holdout test (people per group, weeks) that would settle the question. A wrong number that looks confident is worse than no number.
+
+`Python` `SQL` `Gemini API` `causal inference`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎟️ Preseat
-**No surprises after you pay.** A movie-ticketing prototype that shows the view from your seat, the all-in price and the refund for every cancellation window *before* you pay. Started from grouping public complaints into three booking surprises, then a product brief, then the build.
+**No surprises after you pay.** A movie-ticketing prototype that shows the view from your seat, the all-in price and the refund for every cancellation window *before* you pay.
+
+**Call I made:** grouped public complaints into 8 types, ranked them by strength of evidence and cut v1 to three surprises: late fees, poor seat views, small refunds. Success metric: premium-seat share. Guardrail: checkout conversion.
 
 `product brief` `React` `TypeScript`
 
@@ -42,7 +58,9 @@ pulkit:
 <td width="50%" valign="top">
 
 ### ✍️ Prompt Studio
-**One rough line in, a finished prompt out.** Pick from 14 established prompt frameworks (or let the AI pick), tune tone, audience and format, then copy. Runs in the browser, with an optional AI-enhance mode.
+**One rough line in, a finished prompt out.** Pick from 14 established prompt frameworks (or let the AI pick), tune tone, audience and format, then copy.
+
+**Call I made:** v1 returned a *meta-prompt*, so users never saw the prompt that would actually run. I rebuilt it to output the finished prompt itself, then rebuilt it again as a Microsoft 365 Copilot agent after stakeholder feedback.
 
 `JavaScript` `Vercel` `LLM`
 
